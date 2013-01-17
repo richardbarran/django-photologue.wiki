@@ -13,6 +13,9 @@ If you're using Photologue and would like to have your site linked, just open
 a new issue with the URL and a description of the site - or change the docs 
 yourself and send a pull request. 
 
+.. Note to self: images should be 400px wide, resizepic.com is a quick way of 
+   resizing them.
+
 Poradopedia
 ~~~~~~~~~~~
 From the author: "Poradopedia.pl is a polish website with tons of articles, 
