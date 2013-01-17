@@ -13,7 +13,20 @@ If you're using Photologue and would like to have your site linked, just open
 a new issue with the URL and a description of the site - or change the docs 
 yourself and send a pull request. 
 
-mahotribalbellydance
+Poradopedia
+~~~~~~~~~~~
+From the author: "Poradopedia.pl is a polish website with tons of articles, 
+tools and calculators helping in every day life. Focused on life hacks, 
+personal development, ecology and more."
+
+Uses custom templates rather than the ones provided by default.
+
+.. image:: images/screenshot_poradopedia.png
+    :align: center
+
+`Visit site <http://www.poradopedia.pl/inspiracje/>`_
+
+Mahotribalbellydance
 ~~~~~~~~~~~~~~~~~~~~
 This uses a forked version of Photologue which uses a Lightbox for displaying photos instead of individual Photo pages:
 
