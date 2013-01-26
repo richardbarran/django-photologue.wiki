@@ -20,3 +20,9 @@ New templates
 =============
 Maybe the templates can be improved - for example, some of the css class names are not brilliant (what's the difference between gallery-photo and photo-gallery?).
 
+Sorting photos in a gallery
+===========================
+Add option to sort the photos in a gallery (for example by using django-admin-sortable).
+
+
+
