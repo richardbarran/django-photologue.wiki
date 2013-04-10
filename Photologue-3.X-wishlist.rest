@@ -8,6 +8,15 @@ Third-party thumbnailing
 ========================
 Photologue manages thumbnails internally. At the same time, there are many 3rd party packages for creating thumbnails of images - maybe we are re-inventing the wheel, and should rip out all of this code from Photologue and instead rely on another package.
 
+    "Photologue is a huge app, and i believe if it more easy to mantain if we separate these responsibilities os management and processing. Look I'm not saying to drop this funcionality, I believe we can use them simply by calling the methods that already exist on photologue
+    
+    There are a lot of packages created especifically to process images:
+    https://github.com/SmileyChris/easy-thumbnails
+    https://github.com/jdriscoll/django-imagekit
+    https://github.com/globocom/thumbor"
+
+-- `Petry <https://github.com/petry>`_
+
 Bulk uploading of photos
 ========================
 If the user wants to upload many photos, they have to zip them up and upload the zip. The interface for this is clunky - we could use a JS image uploader to make the experience far more enjoyable.
