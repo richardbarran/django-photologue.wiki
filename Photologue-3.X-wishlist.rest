@@ -1,12 +1,8 @@
 Although current focus is on fixing bugs in Photologue, at some point we will look to the future and start evolving and improving Photologue. Here is a personal wishlist; please feel free to discuss it on the mailing list and make new suggestions!
 
-Plinit
-======
-New installs of Photologue need some basic data setting up (for eg. Photosizes). At present the user has to run a management command and answer a series of questions. Is there a better way of doing this? A South migration?
-
 Third-party thumbnailing
 ========================
-Photologue manages thumbnails internally. At the same time, there are many 3rd party packages for creating thumbnails of images - maybe we are re-inventing the wheel, and should rip out all of this code from Photologue and instead rely on another package.
+Photologue manages thumbnails internally. However, there are many 3rd party packages for creating thumbnails of images - maybe we are re-inventing the wheel, and should rip out all of this code from Photologue and instead rely on another package.
 
     "Photologue is a huge app, and i believe if it more easy to mantain if we separate these responsibilities os management and processing. Look I'm not saying to drop this funcionality, I believe we can use them simply by calling the methods that already exist on photologue
     
@@ -16,6 +12,20 @@ Photologue manages thumbnails internally. At the same time, there are many 3rd p
     https://github.com/globocom/thumbor"
 
 -- `Petry <https://github.com/petry>`_
+
+Marcos Petry has started a branch to integrate ImageKit - this will be a big change, and will require a number of changes elsewhere in the project.
+
+Extending Gallery and Photo
+===========================
+By this, I mean providing a way for the developer to extend these models in his project, and to tell Photologue to use these instead of the default classes.
+
+This change will be required if we switch to ImageKit (as the developer will need a way to define custom image sizes).
+
+As a bonus it will allow us to remove the tagging feature from Photologue - not all developers need it, so it might be better to have it as a customisation, and let Photologue concentrate on providing only core features.
+
+JS photo uploader
+=================
+Can uploading of photos be uploaded? For example, when you do an image search you can drag-and-drop an image file onto the browser window. Would such an interface improve Photologue?
 
 Bulk uploading of photos
 ========================
@@ -29,9 +39,14 @@ New templates
 =============
 Maybe the templates can be improved - for example, some of the css class names are not brilliant (what's the difference between gallery-photo and photo-gallery?).
 
+Also, it would be nice if the developer could add CSS classes when they integrate Photologue into their own project.
+
 Sorting photos in a gallery
 ===========================
 Add option to sort the photos in a gallery (for example by using django-admin-sortable).
 
+Plinit
+======
+New installs of Photologue need some basic data setting up (for eg. Photosizes). At present the user has to run a management command and answer a series of questions. The current plan is that we will switch to ImageKit, and that this step can be removed.
 
 
