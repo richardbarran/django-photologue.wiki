@@ -39,8 +39,8 @@ New templates
 =============
 Maybe the templates can be improved - for example, some of the css class names are not brilliant (what's the difference between gallery-photo and photo-gallery?).
 
-* It would be nice if the developer could add CSS classes when they integrate Photologue into their own project.
 * Given the popularity of Twitter-bootstrap, would it make sense to change the templates to use markup in the style expected by Bootstrap - e.g. have the gallery thumbnails as <li> rather than as <div>s?
+* If we do make the change to Twitter-bootstrap, then we probably should keep the existing templates in a 'contrib' folder and have a SETTING to allow devs to easily continue using them.
 * At present the 'sample size' show in a gallery is fixed - would be nice to be able to set this (or override this) from a template; it would give more control of a display feature to the front-end devs.
 
 
