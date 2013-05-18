@@ -45,8 +45,3 @@ Sorting photos in a gallery
 ===========================
 Add option to sort the photos in a gallery (for example by using django-admin-sortable).
 
-Plinit
-======
-New installs of Photologue need some basic data setting up (for eg. Photosizes). At present the user has to run a management command and answer a series of questions. The current plan is that we will switch to ImageKit, and that this step can be removed.
-
-
