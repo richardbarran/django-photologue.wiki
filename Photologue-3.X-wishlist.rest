@@ -48,3 +48,6 @@ Sorting photos in a gallery
 ===========================
 Add option to sort the photos in a gallery (for example by using django-admin-sortable).
 
+Image file name
+===============
+Currently the length of this field can be set via IMAGE_FIELD_MAX_LENGTH (defaults to 100); it don't work any more because South has hard-coded a snapshot of the table definition at a point in time (as pointed out by Xavier Ordoquy). Probably this setting should be taken out, instead if the dev needs a longer field, he/she can override the field by extending the Photo model.
