@@ -42,6 +42,9 @@ Maybe the templates can be improved - for example, some of the css class names a
 * Given the popularity of Twitter-bootstrap, would it make sense to change the templates to use markup in the style expected by Bootstrap - e.g. have the gallery thumbnails as <li> rather than as <div>s?
 * If we do make the change to Twitter-bootstrap, then we probably should keep the existing templates in a 'contrib' folder and have a SETTING to allow devs to easily continue using them.
 * At present the 'sample size' show in a gallery is fixed - would be nice to be able to set this (or override this) from a template; it would give more control of a display feature to the front-end devs.
+* Remember that these templates need to be i18n.
+
+Note: now that we can override the template styles (as per Petry-admin) then maybe we can put these new templates ASAP into 'contrib', then switch them with the existing templates in 3.X.
 
 
 Sorting photos in a gallery
