@@ -1,4 +1,11 @@
-Although current focus is on fixing bugs in Photologue, at some point we will look to the future and start evolving and improving Photologue. Here is a personal wishlist; please feel free to discuss it on the mailing list and make new suggestions!
+Although current focus is on fixing bugs in Photologue, at some point we will look to the future and start evolving and improving Photologue. The plan is to start a 3.X series of releases; Photologue will continue for some continue, mostly with bug fixes.
+
+Meanwhile Photologue 3.X will be added onto Pypi as its own package - 'django-photologue3' - and will evolve quite rapidly between releases. The idea is to bring lots of new features, release them quickly, and to continuously improve the application. This does mean that websites using Photologue 3.X will need to pay attention every time that they upgrade versions!
+
+The long-term plan is that once Photologue 3.X is the best gallery application ever made, and the number of commits drops away, then we will get rid of the photologue3 package and return to just using 'django-photologue' on Pypi.
+
+
+Here is a personal wishlist of new features; please feel free to discuss it on the mailing list and make new suggestions!
 
 Third-party thumbnailing
 ========================
