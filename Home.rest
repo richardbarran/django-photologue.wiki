@@ -2,9 +2,7 @@ There's not much at present in this wiki, but you will find:
 
 `Some example websites using Photologue <https://github.com/jdriscoll/django-photologue/wiki/Examples-and-forks>`_
 
-`Photologue 2.X roadmap <https://github.com/jdriscoll/django-photologue/wiki/Photologue-2.X-roadmap>`_
-
-`Photologue 3.X wishlist <https://github.com/jdriscoll/django-photologue/wiki/Photologue-3.X-wishlist>`_
+`Photologue wishlist <https://github.com/jdriscoll/django-photologue/wiki/Photologue-wishlist>`_
 
 What is Photologue?
 -------------------
