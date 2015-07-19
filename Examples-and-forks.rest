@@ -29,12 +29,12 @@ Uses custom templates rather than the ones provided by default.
 
 `Visit site <http://www.poradopedia.pl/inspiracje/>`_
 
-Mahotribalbellydance
-~~~~~~~~~~~~~~~~~~~~
-This uses a forked version of Photologue which uses a Lightbox for displaying photos instead of individual Photo pages:
+Henk & Arina Kamp - Antique Collectors
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+An antique dealers website - uses the standard Photologue templates.
 
-.. image:: images/screenshot_mahoTBD.png
+.. image:: images/screenshot_henkkamp.png
     :align: center
 
-`Visit site <http://www.mahotribalbellydance.com/photologue/gallery/page/1/>`_
+`Visit site <http://www.henkkamp.net/photologue/gallerylist/>`_
     
