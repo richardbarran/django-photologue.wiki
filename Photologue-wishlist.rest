@@ -1,10 +1,3 @@
-Although current focus is on fixing bugs in Photologue, at some point we will look to the future and start evolving and improving Photologue. The plan is to start a 3.X series of releases; Photologue will continue for some continue, mostly with bug fixes.
-
-Meanwhile Photologue 3.X will be added onto Pypi as its own package - 'django-photologue3' - and will evolve quite rapidly between releases. The idea is to bring lots of new features, release them quickly, and to continuously improve the application. This does mean that websites using Photologue 3.X will need to pay attention every time that they upgrade versions!
-
-The long-term plan is that once Photologue 3.X is the best gallery application ever made, and the number of commits drops away, then we will get rid of the photologue3 package and return to just using 'django-photologue' on Pypi.
-
-
 Here is a personal wishlist of new features; please feel free to discuss it on the mailing list and make new suggestions!
 
 Third-party thumbnailing
@@ -41,22 +34,6 @@ If the user wants to upload many photos, they have to zip them up and upload the
 Lightbox
 ========
 A common way of displaying photos from a gallery - is it something to have as an option in Photologue?
-
-New templates
-=============
-Maybe the templates can be improved - for example, some of the css class names are not brilliant (what's the difference between gallery-photo and photo-gallery?).
-
-* Given the popularity of Twitter-bootstrap, would it make sense to change the templates to use markup in the style expected by Bootstrap - e.g. have the gallery thumbnails as <li> rather than as <div>s?
-* If we do make the change to Twitter-bootstrap, then we probably should keep the existing templates in a 'contrib' folder and have a SETTING to allow devs to easily continue using them.
-* At present the 'sample size' show in a gallery is fixed - would be nice to be able to set this (or override this) from a template; it would give more control of a display feature to the front-end devs.
-* Remember that these templates need to be i18n.
-
-Note: now that we can override the template styles (as per Petry-admin) then maybe we can put these new templates ASAP into 'contrib', then switch them with the existing templates in 3.X.
-
-
-Sorting photos in a gallery
-===========================
-Add option to sort the photos in a gallery (for example by using django-admin-sortable).
 
 Image file name
 ===============
