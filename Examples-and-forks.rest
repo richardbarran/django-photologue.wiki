@@ -16,6 +16,12 @@ yourself and send a pull request.
 .. Note to self: images should be 400px wide, resizepic.com is a quick way of 
    resizing them.
 
+Cubells.io
+~~~~~~~~~~
+A simple photo gallery page. Uses custom templates rather than the ones provided by default.
+
+`Visit site <https://cubells.io/pictures/>`_
+
 Poradopedia
 ~~~~~~~~~~~
 From the author: "Poradopedia.pl is a polish website with tons of articles, 
