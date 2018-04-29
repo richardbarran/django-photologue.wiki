@@ -20,6 +20,9 @@ Cubells.io
 ~~~~~~~~~~
 A simple photo gallery page. Uses custom templates rather than the ones provided by default.
 
+.. image:: images/cubells-io-screenshot.png
+    :align: center
+
 `Visit site <https://cubells.io/pictures/>`_
 
 Poradopedia
